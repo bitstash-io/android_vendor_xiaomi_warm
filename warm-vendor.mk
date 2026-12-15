@@ -1114,6 +1114,7 @@ PRODUCT_PACKAGES += \
     libgnss \
     libgnsspps \
     libgoodixfingerprint \
+    libsl_fp_impl \
     libgps.utils \
     libgpt \
     libgpu_tonemapper \
@@ -1781,6 +1782,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.media.c2audio@1.0-service \
     vendor.silead.hardware.fingerprintext-service \
     vendor.xiaomi.hardware.displayfeature_aidl-service \
+    vendor.silead.hardware.fingerprintext-service \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
